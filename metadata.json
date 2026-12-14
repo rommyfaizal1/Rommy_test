@@ -1,0 +1,8 @@
+{
+  "name": "Stool Background Editor",
+  "description": "An AI-powered tool to edit product backgrounds, specifically designed to darken backgrounds and remove backdrops.",
+  "requestFramePermissions": [],
+  "majorCapabilities": [
+    "MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"
+  ]
+}
